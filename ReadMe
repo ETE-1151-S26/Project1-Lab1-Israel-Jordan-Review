@@ -1,0 +1,27 @@
+Welcome to the New Vegas Battle Simulator.  
+It features 
+-a custom S.P.E.C.I.A.L. character creation system
+-a library of wasteland creatures
+-a dynamic critical hit system based on your Luck stat.
+The project is built using a modular object-oriented approach, separating data (the Header), logic (the Class methods), and flow (the Main entry point).
+
+game.hpp: Contains the StatIndex enum, the NewVegas class definition, and the enemy template structures.
+
+game.cpp:  Contains the math for damage calculation, the enemy library data, and the character creation logic.
+
+main.cpp: Handles the game loop, memory allocation (pointers), and triggers the battle.
+our stats aren't just numbers; they directly influence the math of the battle
+Strength: Multiplied by 2 to determine base Attack.
+
+Endurance: Determines your Defense (damage mitigation).
+
+Agility: Mapped to Evasion (potential for future dodge mechanics).
+
+Luck: Calculates your Critical Hit chance (capped at 10%). 
+
+The engine uses a standardized damage formula to ensure every point of defense matters
+Characters are created using the new keyword to ensure they persist through different function scopes, and are manually cleaned up using delete to prevent memory leaks.
+How to Play 
+Identity: Enter your name when prompted by Doc Mitchell. 
+S.P.E.C.I.A.L.: Distribute your points (1-10).
+"Battle: Engage in turn-based combat. Watch for CRITICAL HITS based on your Luck
