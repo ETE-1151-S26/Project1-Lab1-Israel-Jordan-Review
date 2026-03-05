@@ -1,0 +1,9 @@
+*
+!.*
+!*/
+!*.*
+!.gitignore
+# Folders
+.vscode/*
+temp/
+build/
